@@ -1,0 +1,14 @@
+.box{
+    background-color: violet;
+}
+
+.button{
+    background-color: blueviolet;
+    opacity: 0.62;
+    transition: opacity 500ms ease 0s;
+}
+
+.button:hover{
+    opacity: 1;
+    transform: translateY(-5px);
+}
